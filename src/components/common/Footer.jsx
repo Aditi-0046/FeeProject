@@ -11,7 +11,7 @@ function Footer() {
 
         <div className="footer-right">
           <p>Built with React + CSS3</p>
-          
+          <p></p>
         </div>
       </div>
     </footer>
