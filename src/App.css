@@ -182,3 +182,184 @@
     border-right-color: var(--border);
   }
 }
+
+
+/* ----- Home Page ----- */
+.home-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-main {
+  flex: 1;
+}
+
+/* Hero */
+.hero {
+  padding: 64px 0 56px;
+  background-color: #f8fbff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.hero-content {
+  max-width: 760px;
+}
+
+.hero-label,
+.section-label {
+  margin-bottom: 12px;
+  color: #2563eb;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+}
+
+.hero h1 {
+  max-width: 700px;
+  margin-bottom: 18px;
+  color: #111827;
+  font-size: 2.35rem;
+  letter-spacing: -0.04em;
+}
+
+.hero h1 span {
+  color: #2563eb;
+}
+
+.hero-sub {
+  max-width: 660px;
+  color: #4b5563;
+  font-size: 1.05rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+/* Shared section headings */
+.how-it-works,
+.roles-section,
+.home-cta {
+  padding: 56px 0;
+}
+
+.how-it-works h2,
+.roles-section h2,
+.home-cta h2 {
+  max-width: 650px;
+  color: #111827;
+  font-size: 1.75rem;
+  letter-spacing: -0.02em;
+}
+
+/* Numbered study steps: intentionally not cards */
+.steps-layout {
+  display: grid;
+  gap: 0;
+  margin-top: 28px;
+  border-top: 1px solid #d1d5db;
+}
+
+.study-step {
+  display: flex;
+  gap: 18px;
+  padding: 22px 0;
+  border-bottom: 1px solid #d1d5db;
+}
+
+.step-number {
+  min-width: 42px;
+  color: #2563eb;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.study-step h3 {
+  margin-bottom: 6px;
+  color: #111827;
+  font-size: 1.1rem;
+}
+
+.study-step p {
+  margin: 0;
+  color: #4b5563;
+}
+
+/* Student and teacher columns */
+.roles-section {
+  background-color: #f8fafc;
+}
+
+.roles-layout {
+  display: grid;
+  gap: 40px;
+}
+
+.role-content p:not(.section-label) {
+  max-width: 520px;
+  margin-top: 14px;
+  color: #4b5563;
+}
+
+.role-teacher {
+  padding-top: 32px;
+  border-top: 1px solid #d1d5db;
+}
+
+.role-list {
+  margin-top: 22px;
+  margin-left: 20px;
+  color: #374151;
+}
+
+.role-list li {
+  margin-bottom: 10px;
+  padding-left: 4px;
+}
+
+/* Final call-to-action */
+.home-cta-content {
+  text-align: center;
+}
+
+.home-cta-content h2 {
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.home-cta-content p {
+  margin: 12px auto 22px;
+  color: #4b5563;
+}
+
+/* Footer */
+.footer {
+  margin-top: 0;
+  background-color: #111827;
+  color: #d1d5db;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+.footer h3 {
+  margin-bottom: 4px;
+  color: #ffffff;
+}
+
+.footer p {
+  margin: 0;
+}
+
+.footer-note {
+  font-size: 0.9rem;
+}
