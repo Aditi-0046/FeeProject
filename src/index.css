@@ -293,3 +293,152 @@ p {
     text-align: center;
   }
 }
+
+
+/* ----- Authentication Pages ----- */
+.auth-page {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.auth-main {
+  flex: 1;
+}
+
+.auth-section {
+  padding: 40px 0 56px;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.auth-intro {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.auth-eyebrow {
+  margin-bottom: 8px;
+  color: #2563eb;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.auth-intro h1 {
+  margin-bottom: 10px;
+  color: #111827;
+  font-size: 2rem;
+}
+
+.auth-intro p {
+  margin-bottom: 0;
+  color: #4b5563;
+}
+
+.auth-form {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 22px;
+  background-color: #ffffff;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: inline-block;
+  margin-bottom: 6px;
+  color: #374151;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.form-input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+  padding: 10px 12px;
+  color: #111827;
+  background-color: #ffffff;
+}
+
+.form-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px #dbeafe;
+}
+
+.input-error {
+  border-color: #dc2626;
+}
+
+.input-error:focus {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 3px #fee2e2;
+}
+
+.form-error {
+  margin-top: 6px;
+  margin-bottom: 0;
+  color: #b91c1c;
+  font-size: 0.85rem;
+}
+
+.form-success {
+  margin-bottom: 16px;
+  border-left: 3px solid #16a34a;
+  padding: 10px 12px;
+  color: #166534;
+  background-color: #f0fdf4;
+  font-size: 0.9rem;
+}
+
+.auth-general-error {
+  margin-bottom: 16px;
+  border-left: 3px solid #dc2626;
+  padding: 10px 12px;
+  background-color: #fef2f2;
+}
+
+.auth-submit {
+  width: 100%;
+  margin-top: 2px;
+}
+
+.auth-switch {
+  margin: 18px 0 0;
+  color: #4b5563;
+  text-align: center;
+  font-size: 0.92rem;
+}
+
+.auth-switch a {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.auth-switch a:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+  .auth-section {
+    padding-top: 64px;
+    padding-bottom: 80px;
+  }
+
+  .auth-intro h1 {
+    font-size: 2.25rem;
+  }
+
+  .auth-form {
+    padding: 28px;
+  }
+}
