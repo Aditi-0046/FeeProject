@@ -1,14 +1,10 @@
-import { useEffect, useState } from "react";
-import { getStorageData, setStorageData } from "../utils/localStorage";
+import useLocalStorage from "./useLocalStorage";
 
 function useTeacherMaterials() {
-  const [teacherMaterials, setTeacherMaterials] = useState(() => {
-    return getStorageData("teacherMaterials", []);
-  });
-
-  useEffect(() => {
-    setStorageData("teacherMaterials", teacherMaterials);
-  }, [teacherMaterials]);
+  const [teacherMaterials, setTeacherMaterials] = useLocalStorage(
+    "teacherMaterials",
+    []
+  );
 
   const addTeacherMaterial = (materialData) => {
     const newMaterial = {

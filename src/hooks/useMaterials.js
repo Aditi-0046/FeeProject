@@ -1,30 +1,12 @@
-import { useEffect, useState } from "react";
-import { getStorageData, setStorageData } from "../utils/localStorage";
+import useLocalStorage from "./useLocalStorage";
 
 function useMaterials() {
-  const [materials, setMaterials] = useState(() => {
-    return getStorageData("materials", []);
-  });
-
-  const [summaries, setSummaries] = useState(() => {
-    return getStorageData("summaries", []);
-  });
-
-  const [savedQuestions, setSavedQuestions] = useState(() => {
-    return getStorageData("savedQuestions", []);
-  });
-
-  useEffect(() => {
-    setStorageData("materials", materials);
-  }, [materials]);
-
-  useEffect(() => {
-    setStorageData("summaries", summaries);
-  }, [summaries]);
-
-  useEffect(() => {
-    setStorageData("savedQuestions", savedQuestions);
-  }, [savedQuestions]);
+  const [materials, setMaterials] = useLocalStorage("materials", []);
+  const [summaries, setSummaries] = useLocalStorage("summaries", []);
+  const [savedQuestions, setSavedQuestions] = useLocalStorage(
+    "savedQuestions",
+    []
+  );
 
   const addMaterial = (materialData) => {
     const newMaterial = {

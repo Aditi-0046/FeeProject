@@ -1,14 +1,7 @@
-import { useEffect, useState } from "react";
-import { getStorageData, setStorageData } from "../utils/localStorage";
+import useLocalStorage from "./useLocalStorage";
 
 function useQuizzes() {
-  const [quizzes, setQuizzes] = useState(() => {
-    return getStorageData("quizzes", []);
-  });
-
-  useEffect(() => {
-    setStorageData("quizzes", quizzes);
-  }, [quizzes]);
+  const [quizzes, setQuizzes] = useLocalStorage("quizzes", []);
 
   const addQuiz = (quizData) => {
     const newQuiz = {

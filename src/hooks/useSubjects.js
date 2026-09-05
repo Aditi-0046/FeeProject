@@ -1,14 +1,7 @@
-import { useEffect, useState } from "react";
-import { getStorageData, setStorageData } from "../utils/localStorage";
+import useLocalStorage from "./useLocalStorage";
 
 function useSubjects() {
-  const [subjects, setSubjects] = useState(() => {
-    return getStorageData("subjects", []);
-  });
-
-  useEffect(() => {
-    setStorageData("subjects", subjects);
-  }, [subjects]);
+  const [subjects, setSubjects] = useLocalStorage("subjects", []);
 
   const addSubject = (name) => {
     const newSubject = {
