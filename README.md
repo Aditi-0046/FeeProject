@@ -1,16 +1,28 @@
-# React + Vite
+# StudyMate – Front End Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple study-management web application for students and teachers, built with React, React Router, CSS3, and localStorage. 
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### For Students
 
-## React Compiler
+- Add subjects and topics
+- Track progress per subject
+- Add study notes
+- Generate mock summaries and questions
+- Attempt MCQ quizzes and view results
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### For Teachers
 
-## Expanding the ESLint configuration
+- Add subjects and topics
+- Add teaching material
+- Create MCQ quizzes from material
+- Preview created quizzes
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- React (functional components, hooks)
+- React Router (protected routes, dynamic routes)
+- CSS3 (Flexbox, Grid, media queries)
+- localStorage for data persistence
+- Custom hooks for reusable logic
