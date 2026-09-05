@@ -14,7 +14,8 @@ import SubjectDetails from "./pages/student/SubjectDetails";
 import StudyMaterial from "./pages/student/StudyMaterial";
 import Summary from "./pages/student/Summary";
 import Questions from "./pages/student/Questions";
-import Quiz from "./pages/student/Quiz";
+import QuizList from "./pages/student/QuizList";
+import QuizAttempt from "./pages/student/QuizAttempt";
 import QuizResult from "./pages/student/QuizResult";
 
 import TeacherDashboard from "./pages/teacher/TeacherDashboard";
@@ -44,7 +45,8 @@ function App() {
           <Route path="material" element={<StudyMaterial />} />
           <Route path="summary" element={<Summary />} />
           <Route path="questions" element={<Questions />} />
-          <Route path="quiz/:quizId" element={<Quiz />} />
+          <Route path="quiz-list" element={<QuizList />} />
+          <Route path="quiz/:quizId" element={<QuizAttempt />} />
           <Route path="result/:quizId" element={<QuizResult />} />
         </Route>
       </Route>

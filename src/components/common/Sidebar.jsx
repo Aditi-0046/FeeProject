@@ -7,6 +7,7 @@ function Sidebar({ role }) {
     { label: "Study Material", path: "/student/material" },
     { label: "Summary", path: "/student/summary" },
     { label: "Questions", path: "/student/questions" },
+    { label: "Quizzes", path: "/student/quiz-list" },
   ];
 
   const teacherLinks = [
