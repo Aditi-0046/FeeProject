@@ -26,3 +26,4 @@ A simple study-management web application for students and teachers, built with 
 - CSS3 (Flexbox, Grid, media queries)
 - localStorage for data persistence
 - Custom hooks for reusable logic
+Contributed by a team member.
